@@ -1,0 +1,15 @@
+#color{
+    color: coral;
+}
+#size{
+    font-size: 2rem;
+}
+#weight{
+    font-weight: 900;
+}
+#family{
+    font-family: 'caveat',cursive;
+}
+#align{
+    text-align: right;
+}
